@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "character": {
+    "id": "sample-designer",
+    "form": "coat-v1",
+    "stage": "design"
+  },
+  "board": {
+    "kind": "combined",
+    "mask_route": "local_patch",
+    "background": "#FFFFFF",
+    "opaque": true,
+    "format": "PNG",
+    "color_space": "sRGB",
+    "unlabeled": true,
+    "no_dividers": true,
+    "no_independent_props": true,
+    "preserve_lighting_material": true,
+    "external_mask_instructions": false,
+    "original_preserved": true,
+    "patch_scope": [
+      "body/front",
+      "body/left_profile",
+      "body/right_profile"
+    ],
+    "references": [
+      {
+        "id": "fictional-head-board",
+        "character_id": "sample-designer",
+        "form": "coat-v1",
+        "roles": [
+          "head_identity"
+        ],
+        "authorized": true,
+        "usable": true
+      },
+      {
+        "id": "fictional-body-board",
+        "character_id": "sample-designer",
+        "form": "coat-v1",
+        "roles": [
+          "body_proportion",
+          "wardrobe",
+          "lighting_material"
+        ],
+        "authorized": true,
+        "usable": true
+      }
+    ],
+    "cells": [
+      {
+        "row": "head",
+        "angle": "front",
+        "character_id": "sample-designer",
+        "form": "coat-v1",
+        "mirrored": false,
+        "mask": "none",
+        "framing": "head_short_neck",
+        "preserve_head_outline": true,
+        "reference_ids": [
+          "fictional-head-board"
+        ],
+        "whole_head_removed": false
+      },
+      {
+        "row": "head",
+        "angle": "back",
+        "character_id": "sample-designer",
+        "form": "coat-v1",
+        "mirrored": false,
+        "mask": "none",
+        "framing": "head_short_neck",
+        "preserve_head_outline": true,
+        "reference_ids": [
+          "fictional-head-board"
+        ],
+        "whole_head_removed": false
+      },
+      {
+        "row": "head",
+        "angle": "left_profile",
+        "character_id": "sample-designer",
+        "form": "coat-v1",
+        "mirrored": false,
+        "mask": "none",
+        "framing": "head_short_neck",
+        "preserve_head_outline": true,
+        "reference_ids": [
+          "fictional-head-board"
+        ],
+        "whole_head_removed": false
+      },
+      {
+        "row": "head",
+        "angle": "right_profile",
+        "character_id": "sample-designer",
+        "form": "coat-v1",
+        "mirrored": false,
+        "mask": "none",
+        "framing": "head_short_neck",
+        "preserve_head_outline": true,
+        "reference_ids": [
+          "fictional-head-board"
+        ],
+        "whole_head_removed": false
+      },
+      {
+        "row": "body",
+        "angle": "front",
+        "character_id": "sample-designer",
+        "form": "coat-v1",
+        "mirrored": false,
+        "mask": "white_head_interior",
+        "framing": "full_head_to_feet",
+        "preserve_head_outline": true,
+        "reference_ids": [
+          "fictional-body-board"
+        ],
+        "whole_head_removed": false,
+        "preserve_body_proportion": true,
+        "preserve_body_silhouette": true,
+        "preserve_wardrobe": true
+      },
+      {
+        "row": "body",
+        "angle": "back",
+        "character_id": "sample-designer",
+        "form": "coat-v1",
+        "mirrored": false,
+        "mask": "none",
+        "framing": "full_head_to_feet",
+        "preserve_head_outline": true,
+        "reference_ids": [
+          "fictional-body-board"
+        ],
+        "whole_head_removed": false,
+        "preserve_body_proportion": true,
+        "preserve_body_silhouette": true,
+        "preserve_wardrobe": true,
+        "preserve_rear_head_and_hair": true,
+        "preserve_hair_body_relation": true
+      },
+      {
+        "row": "body",
+        "angle": "left_profile",
+        "character_id": "sample-designer",
+        "form": "coat-v1",
+        "mirrored": false,
+        "mask": "white_head_interior",
+        "framing": "full_head_to_feet",
+        "preserve_head_outline": true,
+        "reference_ids": [
+          "fictional-body-board"
+        ],
+        "whole_head_removed": false,
+        "preserve_body_proportion": true,
+        "preserve_body_silhouette": true,
+        "preserve_wardrobe": true
+      },
+      {
+        "row": "body",
+        "angle": "right_profile",
+        "character_id": "sample-designer",
+        "form": "coat-v1",
+        "mirrored": false,
+        "mask": "white_head_interior",
+        "framing": "full_head_to_feet",
+        "preserve_head_outline": true,
+        "reference_ids": [
+          "fictional-body-board"
+        ],
+        "whole_head_removed": false,
+        "preserve_body_proportion": true,
+        "preserve_body_silhouette": true,
+        "preserve_wardrobe": true
+      }
+    ]
+  }
+}

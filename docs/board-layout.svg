@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" role="img" aria-labelledby="t d"><title id="t">Combined board layout</title><desc id="d">Top four head views unmasked; bottom four body views with white head interiors on front and two side views only; unmasked rear view shows long twin tails extending to hip level.</desc><rect width="900" height="580" rx="15" fill="#f3f6fb"/><g font-family="Arial,sans-serif" fill="#243448"><text x="24" y="31" font-size="22" font-weight="bold">Four true directions · two rows</text><text x="24" y="53" font-size="12">Synthetic schematic only. Delivery artwork is unlabelled on continuous pure white.</text>
+<text x="120" y="82" text-anchor="middle" font-size="13" font-weight="bold">Front</text>
+<circle cx="120" cy="133" r="32" fill="#c1d4e8" stroke="#536f8c" stroke-width="2"/><path d="M110 165v10h20v-10" fill="#c1d4e8" stroke="#536f8c"/>
+<circle cx="110" cy="130" r="3"/><circle cx="130" cy="130" r="3"/>
+<circle cx="120" cy="223" r="18" fill="white" stroke="#536f8c" stroke-width="2"/><path d="M111 242 L89 256 L95 300 L107 300 L107 337 L116 337 L120 305 L124 337 L133 337 L133 300 L145 300 L151 256 L129 242Z" fill="#8caac8" stroke="#536f8c" stroke-width="2"/><text x="120" y="363" text-anchor="middle" font-size="12">Face interior only</text>
+<text x="320" y="82" text-anchor="middle" font-size="13" font-weight="bold">Back</text>
+<circle cx="320" cy="133" r="32" fill="#c1d4e8" stroke="#536f8c" stroke-width="2"/><path d="M310 165v10h20v-10" fill="#c1d4e8" stroke="#536f8c"/>
+<path d="M300 122q20 -15 40 0" fill="none" stroke="#536f8c" stroke-width="2"/>
+<circle cx="320" cy="223" r="18" fill="#c1d4e8" stroke="#536f8c" stroke-width="2"/><path d="M311 242 L289 256 L295 300 L307 300 L307 337 L316 337 L320 305 L324 337 L333 337 L333 300 L345 300 L351 256 L329 242Z" fill="#8caac8" stroke="#536f8c" stroke-width="2"/><g fill="#56789a" stroke="#344d67" stroke-width="1.5"><path d="M307 223 Q292 234 289 259 Q290 284 294 308 Q308 301 308 274 L320 235Z"/><path d="M333 223 Q348 234 351 259 Q350 284 346 308 Q332 301 332 274 L320 235Z"/></g><text x="320" y="352" text-anchor="middle" font-size="11">Unmasked rear hair</text><text x="320" y="366" text-anchor="middle" font-size="10">Full twin tails to hips</text>
+<text x="520" y="82" text-anchor="middle" font-size="13" font-weight="bold">Own left profile</text>
+<circle cx="520" cy="133" r="32" fill="#c1d4e8" stroke="#536f8c" stroke-width="2"/><path d="M510 165v10h20v-10" fill="#c1d4e8" stroke="#536f8c"/>
+<path d="M500 128l-12 6l12 5" fill="#c1d4e8" stroke="#536f8c"/>
+<circle cx="520" cy="223" r="18" fill="white" stroke="#536f8c" stroke-width="2"/><path d="M511 242 L489 256 L495 300 L507 300 L507 337 L516 337 L520 305 L524 337 L533 337 L533 300 L545 300 L551 256 L529 242Z" fill="#8caac8" stroke="#536f8c" stroke-width="2"/><text x="520" y="363" text-anchor="middle" font-size="12">Face interior only</text>
+<text x="720" y="82" text-anchor="middle" font-size="13" font-weight="bold">Own right profile</text>
+<circle cx="720" cy="133" r="32" fill="#c1d4e8" stroke="#536f8c" stroke-width="2"/><path d="M710 165v10h20v-10" fill="#c1d4e8" stroke="#536f8c"/>
+<path d="M740 128l12 6l-12 5" fill="#c1d4e8" stroke="#536f8c"/>
+<circle cx="720" cy="223" r="18" fill="white" stroke="#536f8c" stroke-width="2"/><path d="M711 242 L689 256 L695 300 L707 300 L707 337 L716 337 L720 305 L724 337 L733 337 L733 300 L745 300 L751 256 L729 242Z" fill="#8caac8" stroke="#536f8c" stroke-width="2"/><text x="720" y="363" text-anchor="middle" font-size="12">Face interior only</text>
+<text x="24" y="399" font-size="13">Top: unmasked face detail. Bottom: outer head/body geometry retained; true back preserves whole hair length.</text><rect x="22" y="420" width="270" height="137" rx="10" fill="#e0f4e5" stroke="#7cae8c"/>
+<rect x="315" y="420" width="270" height="137" rx="10" fill="#fde7e7" stroke="#d59e9d"/>
+<rect x="608" y="420" width="270" height="137" rx="10" fill="#fde7e7" stroke="#d59e9d"/>
+<g font-size="13" font-weight="bold">
+<text x="36" y="442" fill="#185735">CORRECT · interior only</text>
+<text x="329" y="442" fill="#902d28">WRONG · entire head erased</text>
+<text x="622" y="442" fill="#902d28">WRONG · rear hair masked</text>
+</g>
+<circle cx="75" cy="479" r="19" fill="#fff" stroke="#326146" stroke-width="2"/>
+<path d="M58 500 L45 515 L56 540 H94 L105 515 L92 500Z" fill="#91bfa1" stroke="#326146"/>
+<path d="M99 471 L91 477 M99 471 L99 479" stroke="#326146" stroke-width="2" fill="none"/>
+<text x="114" y="476" font-size="12" fill="#185735">Keep outer contour</text>
+<text x="114" y="494" font-size="12" fill="#185735">and complete head.</text>
+<text x="114" y="515" font-size="11">White interior removes</text>
+<text x="114" y="531" font-size="11">competing facial detail.</text>
+<path d="M351 500 L338 515 L349 540 H387 L398 515 L385 500Z" fill="#a7bacd" stroke="#65758b"/>
+<circle cx="368" cy="479" r="19" fill="#fff" stroke="#d59e9d" stroke-dasharray="3 3"/>
+<path d="M353 464L383 494M383 464L353 494" stroke="#bb4740" stroke-width="3"/>
+<text x="410" y="479" font-size="12" fill="#902d28">Missing head geometry</text>
+<text x="410" y="498" font-size="12">distorts body ratio.</text>
+<circle cx="660" cy="479" r="18" fill="#fff" stroke="#65758b"/>
+<path d="M647 491L638 526L647 536L660 501L673 536L682 526L673 491Z" fill="#fff" stroke="#d59e9d" stroke-dasharray="4 3"/>
+<path d="M641 473L679 530M679 473L641 530" stroke="#bb4740" stroke-width="3"/>
+<text x="704" y="479" font-size="12" fill="#902d28">Lost hair length and</text>
+<text x="704" y="498" font-size="12">its back/body relation.</text>
+</g></svg>
